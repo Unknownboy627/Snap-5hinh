@@ -1,0 +1,8 @@
+{
+  "name": "SnapCode AI",
+  "description": "The ultimate Sigma coding sidekick. Text, Snap, or Talk to solve code with main character energy.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
